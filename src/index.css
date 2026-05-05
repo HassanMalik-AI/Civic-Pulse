@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0A2463;
+  --color-accent-blue: #3E92CC;
+  --color-success-green: #2DC653;
+  --color-error-red: #E63946;
+  --color-gray-text: #64748B;
+  --color-border-color: #E2E8F0;
+  --color-bg-light: #F8FAFC;
+
+  --color-primary: var(--color-navy);
+  --color-accent: var(--color-error-red);
+  --color-success: var(--color-success-green);
+  --color-warning: #F4A261;
+  --color-background: var(--color-bg-light);
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+
+  --shadow-bold: 0 20px 25px -5px rgba(10, 36, 99, 0.05), 0 8px 10px -6px rgba(10, 36, 99, 0.05);
+  --shadow-premium: 0 40px 80px -20px rgba(10, 36, 99, 0.12), 0 20px 40px -10px rgba(10, 36, 99, 0.08);
+
+  --color-mesh-1: #0A2463;
+  --color-mesh-2: #0E3696;
+  --color-mesh-3: #1E40AF;
+}
+
+@layer utilities {
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-xl border border-white/20 shadow-premium;
+  }
+
+  .bento-cell {
+    @apply bg-white border border-border-color rounded-[32px] p-8 shadow-sm hover:shadow-bold transition-all duration-500;
+  }
+
+  .modern-button {
+    @apply px-8 py-4 bg-navy text-white font-black text-[10px] uppercase tracking-[0.2em] rounded-2xl hover:bg-navy/90 active:scale-95 transition-all shadow-bold flex items-center justify-center gap-3;
+  }
+
+  .modern-input {
+    @apply w-full h-14 px-6 bg-navy/5 border-2 border-transparent rounded-2xl focus:border-navy focus:bg-white focus:ring-4 focus:ring-navy/5 outline-none font-bold text-sm transition-all text-navy placeholder:text-gray-text/50;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .shake {
+    animation: shake 0.5s cubic-bezier(.36,.07,.19,.97) both;
+  }
+
+  @keyframes shake {
+    10%, 90% { transform: translate3d(-1px, 0, 0); }
+    20%, 80% { transform: translate3d(2px, 0, 0); }
+    30%, 50%, 70% { transform: translate3d(-4px, 0, 0); }
+    40%, 60% { transform: translate3d(4px, 0, 0); }
+  }
+  
+  .animate-mesh {
+    background: radial-gradient(at 0% 0%, var(--color-mesh-1) 0, transparent 50%),
+                radial-gradient(at 50% 0%, var(--color-mesh-2) 0, transparent 50%),
+                radial-gradient(at 100% 0%, var(--color-mesh-3) 0, transparent 50%),
+                radial-gradient(at 50% 50%, var(--color-mesh-1) 0, transparent 50%),
+                radial-gradient(at 0% 100%, var(--color-mesh-2) 0, transparent 50%),
+                radial-gradient(at 100% 100%, var(--color-mesh-3) 0, transparent 50%);
+    background-size: 200% 200%;
+    animation: mesh 10s ease infinite;
+  }
+
+  @keyframes mesh {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  .animate-ticker {
+    animation: ticker 30s linear infinite;
+  }
+
+  @keyframes ticker {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-background text-[#1A1A1A] font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold tracking-tighter;
+  }
+}
+
+.pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: .5;
+  }
+}
+
