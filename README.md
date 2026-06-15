@@ -63,7 +63,3 @@ CivicPulse is a next-generation civic engagement platform that empowers citizens
 - **Pass:** `civicpulse2024`
 
 ---
-
-## 🏆 Developed by
-**Team PulseFoundry**
-*Building for a more resilient future.*
