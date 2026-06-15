@@ -56,10 +56,3 @@ CivicPulse is a next-generation civic engagement platform that empowers citizens
    Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ---
-
-## 🛡️ Admin Access
-- **Portal URL:** `/gov`
-- **User:** `admin`
-- **Pass:** `civicpulse2024`
-
----
