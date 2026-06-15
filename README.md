@@ -4,8 +4,6 @@
 
 CivicPulse is a next-generation civic engagement platform that empowers citizens to report infrastructure issues while providing local governments with the AI-driven analytics needed to resolve them before they become critical.
 
-## 🚀 Vision
-In modern cities, infrastructure failures often remain invisible until they cause accidents or service outages. CivicPulse uses computer vision and predictive modeling to identify risks early, optimize maintenance workflows, and build community trust through transparency.
 
 ---
 
