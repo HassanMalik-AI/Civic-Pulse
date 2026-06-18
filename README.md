@@ -2,7 +2,7 @@
 
 **Bridging the Gap Between Citizens and Government Through Predictive Intelligence.**
 
-CivicPulse is a next-generation civic engagement platform that empowers citizens to report infrastructure issues while providing local governments with the AI-driven analytics needed to resolve them before they become critical.This is my hackathon project.
+CivicPulse is a next-generation civic engagement platform that empowers citizens to report infrastructure issues while providing local governments with the AI-driven analytics needed to resolve them before they become critical.This is my hackathon project.I build this project google ai studio.
 
 
 ---
